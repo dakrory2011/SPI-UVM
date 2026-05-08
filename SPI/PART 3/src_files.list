@@ -1,0 +1,17 @@
+SPI_master.sv
+SPI.sv
+master_if.sv
+master_config_obj.sv
+master_seq_item.sv
+master_driver.sv
+master_monitor.sv
+master_sequencer.sv
+master_agent.sv
+master_scoreboard.sv
+master_coverage_collector.sv
+master_env.sv
+master_main_seq.sv
+master_reset_seq.sv
+master_sva.sv
+master_test.sv
+top.sv

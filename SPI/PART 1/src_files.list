@@ -1,0 +1,16 @@
+SPI_slave.v
+SPI.sv
+slave_if.sv
+slave_config_obj.sv
+slave_seq_item.sv
+slave_driver.sv
+slave_monitor.sv
+slave_sequencer.sv
+slave_agent.sv
+slave_scoreboard.sv
+slave_coverage_collector.sv
+slave_env.sv
+slave_main_seq.sv
+slave_reset_seq.sv
+slave_test.sv
+top.sv
